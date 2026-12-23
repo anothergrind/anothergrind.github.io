@@ -17,7 +17,7 @@ const string SITE_DESCRIPTION = "CS Student at UTD";
 const string SITE_DOMAIN = "anothergrind.github.io";
 const string SITE_URL = "https://" + SITE_DOMAIN;
 const string AUTHOR_NAME = "Kamsi Ozorji";
-const string AUTHOR_EMAIL = "kjo220000@utdallas.edu";
+const string CV_URL = "/files/Kamsi_Ozorji_CV.pdf";
 const string OUTPUT_FOLDER = "_site";
 const size_t FEED_POST_LIMIT = 10;
 const size_t DESCRIPTION_LIMIT = 160;
@@ -403,7 +403,7 @@ string render_redirect(const string& target) {
 // ---- Feed and sitemap ----
 
 string render_feed(const vector<Page>& posts) {
-    string author = "<author><name>" + AUTHOR_NAME + "</name><email>" + AUTHOR_EMAIL + "</email></author>";
+    string author = "<author><name>" + AUTHOR_NAME + "</name></author>";
     string xml = R"(<?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
 <link href=")" + SITE_URL + R"(/feed.xml" rel="self" type="application/atom+xml" />
@@ -491,12 +491,11 @@ void build_site() {
         string body = replace_all(page.body, "{{ posts }}", render_post_list(posts));
         body = replace_all(body, "{{ photos }}", render_photos());
         write_page(page.url, render_layout(page, SITE_DESCRIPTION, render_markdown(body), navigation));
-        if (page.lists.count("redirect_from") > 0) {
-            for (const string& old_url : page.lists.at("redirect_from")) {
-                write_page(old_url, render_redirect(page.url));
-            }
-        }
     }
+
+    // The CV used to be a page, so its old addresses lead to the PDF.
+    write_page("/cv/", render_redirect(CV_URL));
+    write_page("/resume", render_redirect(CV_URL));
 
     write_page("/feed.xml", render_feed(posts));
     write_page("/sitemap.xml", render_sitemap(pages, posts));
