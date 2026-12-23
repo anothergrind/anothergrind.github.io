@@ -7,8 +7,6 @@ main:
     url: /projects/
   - title: "Photos"
     url: /photos/
-  - title: "Gear"
-    url: /gear/
   - title: "Thoughts"
     url: /thoughts/
   - title: "Contact"
