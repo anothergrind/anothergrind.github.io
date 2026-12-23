@@ -65,7 +65,7 @@ For a photo, put the image in `images/photos/` and add an entry with its file na
 
 **Publishing**
 
-Pushing to `master` makes GitHub Actions test, build and publish the site. This needs **Settings > Pages > Source** set to **GitHub Actions**.
+Pushing to `main` makes GitHub Actions test, build and publish the site. This needs **Settings > Pages > Source** set to **GitHub Actions**.
 
 **License**
 
