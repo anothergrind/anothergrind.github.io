@@ -1,0 +1,17 @@
+main:
+  - title: "Home"
+    url: /
+  - title: "About"
+    url: /about/
+  - title: "Projects"
+    url: /projects/
+  - title: "Photos"
+    url: /photos/
+  - title: "Gear"
+    url: /gear/
+  - title: "Thoughts"
+    url: /thoughts/
+  - title: "Contact"
+    url: /contact/
+  - title: "CV"
+    url: /files/Kamsi_Ozorji_CV.pdf

@@ -1,0 +1,12 @@
+# The generated site
+_site/
+
+# The compiled generator and its test
+/build_site
+/build_site.exe
+/markdown_test
+/markdown_test.exe
+
+# Editor and local tool settings
+.vscode/
+.claude/settings.local.json

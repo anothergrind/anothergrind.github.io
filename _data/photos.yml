@@ -1,0 +1,83 @@
+# Photography gallery — rendered by _pages/photos.md
+#
+# Drop image files into images/photos/ then add an entry here.
+# Entries render top-to-bottom in the order listed, so put your best first.
+#
+# file      (required) filename inside images/photos/
+# alt       (required) description of the image for screen readers
+# caption   (optional) short title shown under the photo
+# location  (optional) where it was shot
+# date      (optional) free text, e.g. "June 2026"
+#
+# Note: the camera clock was unset for the Bay Area rolls, so no dates are
+# listed here — the EXIF timestamps on those files are wrong.
+
+- file: flag-sunset.jpg
+  alt: Two American flags at half-mast catch the last light against a sky graduating from teal to amber, with a silhouetted tree below
+  caption: Half-mast
+  location: Richardson, Texas
+
+- file: cypress-wildflowers.jpg
+  alt: A ridge of wind-sculpted cypress silhouetted against a bright cloudy sky above a hillside of golden yellow wildflowers
+  caption: Yellow hill
+  location: Lands End, San Francisco
+
+- file: golden-gate-teal.jpg
+  alt: The Golden Gate Bridge across teal water, framed by a dark pine branch at upper left and a green headland at lower right
+  caption: Across the strait
+  location: Lands End, San Francisco
+
+- file: berkeley-sunset.jpg
+  alt: A band of orange fire burns through the clouds over the Berkeley campus at dusk, with fog settling below the ridge
+  caption: Burn line
+  location: Berkeley, California
+
+- file: la-souq-interior.jpg
+  alt: A warmly lit shop interior with terracotta vessels in arched wall niches, a backlit LA SOUQ sign, and an olive tree by the window
+  caption: La Souq
+  location: Richardson, Texas
+
+- file: campanile-pink-dusk.jpg
+  alt: Pink and lilac dusk clouds over the Berkeley hills with the Campanile rising at left and lit windows scattered below
+  caption: Cotton candy
+  location: Berkeley, California
+
+- file: lands-end-cypress.jpg
+  alt: A row of wind-bent cypress trees along a ridge above the ocean, with yellow and white wildflowers filling the foreground
+  caption: Windbreak
+  location: Lands End, San Francisco
+
+- file: pelicans-marin-fog.jpg
+  alt: Three pelicans glide over the bay as fog pours over the Marin headlands, with two tiny figures on a cliff at right
+  caption: Fog line
+  location: Lands End, San Francisco
+
+- file: driftwood-golden-gate.jpg
+  alt: A weathered driftwood root fills the left of the frame with the Golden Gate Bridge and Marin headlands beyond
+  caption: Roots and span
+  location: Lands End, San Francisco
+
+- file: park-denim.jpg
+  alt: A first-person view over the photographer's denim knees across a sunlit park lawn, friends sitting on blankets and glass towers rising against a deep blue sky
+  caption: From the grass
+  location: Salesforce Park, San Francisco
+
+- file: quiet-bay.jpg
+  alt: The dark crown of a cypress at lower left against still grey-blue water, a cargo ship crossing, and fog resting on the headlands beyond
+  caption: Still water
+  location: Lands End, San Francisco
+
+- file: cliff-and-bridge.jpg
+  alt: A massive weathered rock face fills the right of the frame above breaking surf, with the Golden Gate Bridge small in the gap between sea stacks and a single bird overhead
+  caption: Through the gap
+  location: San Francisco
+
+- file: golden-gate-fog.jpg
+  alt: The Golden Gate Bridge seen from a cypress-covered headland with fog spilling over the hills behind it
+  caption: Marine layer
+  location: Lands End, San Francisco
+
+- file: sutro-baths-egret.jpg
+  alt: A snowy egret stands at the end of a ruined concrete wall running out into the still water of the Sutro Baths
+  caption: Tenant
+  location: Sutro Baths, San Francisco
